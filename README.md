@@ -25,14 +25,6 @@
 - [Prakash Homes](https://prakashhomes.ca/) 🏠
 - [Nabin Questions Forum](https://forum.nabinpdl.com.np/) 💬
 
-## Contribution Activity
-
-<div align="center">
-
-[![Nabin's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=nabinn10&theme=github-compact&hide_border=true)](https://github.com/nabinn10)
-
-</div>
-
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
